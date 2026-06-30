@@ -1,0 +1,35 @@
+# Environment — NEVER commit these
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.pkl
+test.db
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.cache/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
